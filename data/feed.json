@@ -1,22 +1,11 @@
 {
- "generated": "2026-11-28T06:37:41-05:00",
+ "generated": "2026-11-29T05:13:56-05:00",
  "timezone": "America/New_York",
  "source": {
   "calendar": "Council 8600 Google Calendar",
   "signups": "SignUpGenius"
  },
  "events": [
-  {
-   "id": "CSVConvertd9ab30442366250f8fdc59b64602d062@20261128",
-   "title": "Diaper Collection",
-   "start": "2026-11-28T00:00:00-05:00",
-   "end": "2026-11-28T00:00:00-05:00",
-   "allDay": true,
-   "place": "Parish Center",
-   "notes": "",
-   "links": [],
-   "category": "life"
-  },
   {
    "id": "2jducqh83g80t27fs52oo3l2is_R20241228@google.com@20261128",
    "title": "Diaper, Wipes & Formula Collection",
@@ -1167,6 +1156,17 @@
    "title": "Holy Saturday",
    "start": "2027-03-27T00:00:00-04:00",
    "end": "2027-03-27T00:00:00-04:00",
+   "allDay": true,
+   "place": "",
+   "notes": "",
+   "links": [],
+   "category": "other"
+  },
+  {
+   "id": "CSVConvert6b844197537194f253eab522b393d4e5@20270328",
+   "title": "Easter Sunday",
+   "start": "2027-03-28T00:00:00-04:00",
+   "end": "2027-03-28T00:00:00-04:00",
    "allDay": true,
    "place": "",
    "notes": "",
